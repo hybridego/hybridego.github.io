@@ -25,13 +25,14 @@
 
 ## Categories
 
-- [ai](https://hybridego.github.io/categories/ai/) (3 posts)
+- [ai](https://hybridego.github.io/categories/ai/) (4 posts)
 - [leetcode](https://hybridego.github.io/categories/leetcode/) (2 posts)
 - [tech](https://hybridego.github.io/categories/tech/) (37 posts)
 - [tips](https://hybridego.github.io/categories/tips/) (4 posts)
 
 ## Technical Posts
 
+- [MCP 서버 구축 프레임워크 비교: FastMCP vs 공식 Python SDK](https://hybridego.github.io/2026/12/29/fastmcp-vs-official-mcp-python-sdk/) (2026-12-29 · AI): PrefectHQ/fastmcp와 modelcontextprotocol/python-sdk를 데코레이터, 전송 방식, 인증, OpenAPI 마운트, 테스트 관점에서 비교해 적합한 MCP 서버 프레임워크를 선택하도록 돕습니다.
 - [Claude Code 토큰 비용 절감: 컨텍스트 압축·MCP 정리·Headroom 설정](https://hybridego.github.io/2026/12/28/claude-code-token-cost-optimization/) (2026-12-28 · AI): 대용량 도구 출력과 MCP 확산으로 인한 Claude Code 토큰 낭비를 진단한 뒤, 범위 지정 지침과 세션 주기, Headroom 압축을 적용해 입력 토큰을 줄이는 실전 방법을 설명합니다.
 - [Claude Code vs Codex CLI: 비용·토큰·MCP 실전 비교](https://hybridego.github.io/2026/12/27/claude-code-vs-codex-cli-cost-mcp/) (2026-12-27 · AI): Claude Code와 Codex CLI의 인증·과금·샌드박스·CLAUDE.md와 AGENTS.md·MCP 경계·팀 도입을 저장소에서 확인한 실무 관점으로 자세히 비교하고 도입 기준을 정리합니다.
 - [OpenClaw 에이전트 스킬 정리 (OpenClaw Skills)](https://hybridego.github.io/2026/03/24/openclaw-skills/) (2026-03-24 · AI): Apple 기기 제어, GitHub 관리, 날씨 조회, 주식 분석 등 OpenClaw에서 제공하는 주요 에이전트 스킬들의 전체 목록과 기능을 알아봅니다.
