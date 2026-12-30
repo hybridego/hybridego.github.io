@@ -8,7 +8,11 @@
 col-md-8 col-md-offset-1
 col-sm-12
 col-xs-12
-post-container"><div data-pagefind-ignore=all><article class=post-preview><a href=/2026/12/29/fastmcp-vs-official-mcp-python-sdk/><h2 class=post-title>MCP 서버 구축 프레임워크 비교: FastMCP vs 공식 Python SDK</h2><p class=post-subtitle>두 파이썬 MCP 프레임워크의 데코레이터, 전송, 인증, 테스트를 비교하는 실무 가이드</p><p class=post-content-preview>PrefectHQ/fastmcp와 modelcontextprotocol/python-sdk를 데코레이터, 전송 방식, 인증, OpenAPI 마운트, 테스트 관점에서 비교해 적합한 MCP 서버 프레임워크를 선택하도록 돕습니다.</p></a><p class=post-meta><span class=post-meta-author>Lionel.J</span>
+post-container"><div data-pagefind-ignore=all><article class=post-preview><a href=/2026/12/30/mcp-stdio-sse-connection-troubleshooting/><h2 class=post-title>MCP 서버 연결 오류 진단: stdio, Streamable HTTP, SSE 점검 가이드</h2><p class=post-subtitle>전송·프로세스·스트림 경계를 먼저 분리하고 MCP Inspector로 수정 사항을 검증하세요.</p><p class=post-content-preview>MCP 서버 연결 오류의 주요 원인을 진단합니다. stdio JSON-RPC 스트림 깨짐, GUI 클라이언트의 PATH와 venv 해석 문제, Streamable HTTP 또는 SSE 연결 실패를 점검합니다.</p></a><p class=post-meta><span class=post-meta-author>Lionel.J</span>
+<span aria-hidden=true>·</span>
+<span class=post-date-published>게시 <time datetime=2026-12-30T09:04:33+09:00>2026. 12. 30.</time></span>
+<span aria-hidden=true>·</span>
+<a class=post-meta-category href=/categories/ai/>AI</a></p></article><article class=post-preview><a href=/2026/12/29/fastmcp-vs-official-mcp-python-sdk/><h2 class=post-title>MCP 서버 구축 프레임워크 비교: FastMCP vs 공식 Python SDK</h2><p class=post-subtitle>두 파이썬 MCP 프레임워크의 데코레이터, 전송, 인증, 테스트를 비교하는 실무 가이드</p><p class=post-content-preview>PrefectHQ/fastmcp와 modelcontextprotocol/python-sdk를 데코레이터, 전송 방식, 인증, OpenAPI 마운트, 테스트 관점에서 비교해 적합한 MCP 서버 프레임워크를 선택하도록 돕습니다.</p></a><p class=post-meta><span class=post-meta-author>Lionel.J</span>
 <span aria-hidden=true>·</span>
 <span class=post-date-published>게시 <time datetime=2026-12-29T09:04:33+09:00>2026. 12. 29.</time></span>
 <span aria-hidden=true>·</span>
@@ -44,10 +48,6 @@ post-container"><div data-pagefind-ignore=all><article class=post-preview><a hre
 <span aria-hidden=true>·</span>
 <span class=post-date-published>게시 <time datetime=2025-10-17T09:55:15+09:00>2025. 10. 17.</time></span>
 <span aria-hidden=true>·</span>
-<a class=post-meta-category href=/categories/tech/>Tech</a></p></article><article class=post-preview><a href=/2025/09/18/github-project-analyzer/><h2 class=post-title>GitHub 프로젝트 분석 툴 소개</h2><p class=post-subtitle>GitIngest, DeepWiki, GitDiagram으로 GitHub 리포지토리를 더 효과적으로 분석하세요!</p><p class=post-content-preview>GitHub 리포지토리 분석을 위한 세 가지 강력한 툴, GitIngest, DeepWiki, GitDiagram을 소개합니다.</p></a><p class=post-meta><span class=post-meta-author>Lionel.J</span>
-<span aria-hidden=true>·</span>
-<span class=post-date-published>게시 <time datetime=2025-09-18T15:15:15+09:00>2025. 09. 18.</time></span>
-<span aria-hidden=true>·</span>
 <a class=post-meta-category href=/categories/tech/>Tech</a></p></article></div><nav class=pagination-nav aria-label="페이지 탐색" data-pagefind-ignore=all><ul class=pager><li class=pager-status aria-current=page>1 / 5</li><li class=next><a href=/page/2/ rel=next>Older Posts &rarr;</a></li></ul></nav></div><aside class="col-lg-3 col-lg-offset-0
 col-md-3 col-md-offset-0
 col-sm-12
@@ -61,6 +61,7 @@ sidebar-container" aria-label=사이드바><section class="visible-md visible-lg
 </a><a href=/tags/docker/ title=docker>docker
 </a><a href=/tags/istio/ title=istio>istio
 </a><a href=/tags/linux/ title=linux>linux
+</a><a href=/tags/mcp/ title=mcp>mcp
 </a><a href=/tags/microservice/ title=microservice>microservice
 </a><a href=/tags/rust/ title=rust>rust
 </a><a href=/tags/security/ title=security>security</a></div></section><section><hr class="hidden-sm hidden-xs"><h2 class=sidebar-heading>FRIENDS</h2><ul class=list-inline><li><a target=_blank rel="noopener noreferrer" href=https://hybridego.net/>Lionel's Tistory Blog</a></li></ul></section></aside></div></div></main><footer><div class=container><div class=row><div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1"><ul class="list-inline text-center footer-social" role=list><li><a href=mailto:hybridego@gmail.com aria-label="이메일 보내기"><span class="fa-stack fa-lg" aria-hidden=true><i class="fas fa-circle fa-stack-2x"></i>
