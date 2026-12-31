@@ -8,7 +8,11 @@
 col-md-8 col-md-offset-1
 col-sm-12
 col-xs-12
-post-container"><div data-pagefind-ignore=all><article class=post-preview><a href=/2026/12/30/mcp-stdio-sse-connection-troubleshooting/><h2 class=post-title>MCP 서버 연결 오류 진단: stdio, Streamable HTTP, SSE 점검 가이드</h2><p class=post-subtitle>전송·프로세스·스트림 경계를 먼저 분리하고 MCP Inspector로 수정 사항을 검증하세요.</p><p class=post-content-preview>MCP 서버 연결 오류의 주요 원인을 진단합니다. stdio JSON-RPC 스트림 깨짐, GUI 클라이언트의 PATH와 venv 해석 문제, Streamable HTTP 또는 SSE 연결 실패를 점검합니다.</p></a><p class=post-meta><span class=post-meta-author>Lionel.J</span>
+post-container"><div data-pagefind-ignore=all><article class=post-preview><a href=/2026/12/31/backend-developer-mcp-servers-top5/><h2 class=post-title>백엔드 MCP 서버 스택: PR·SQL·브라우저 QA용 5개 서버 추천</h2><p class=post-subtitle>검증된 설정 스니펫과 명시적 쓰기 경계, 토큰 예산 제어를 담은 5개 서버 스택</p><p class=post-content-preview>GitHub, PostgreSQL용 MCP Toolbox, Playwright, 참조 Filesystem·Git 서버, FastMCP 가드레일을 조합해 백엔드 MCP 스택을 구성하는 방법과 쓰기 경계, 토큰 예산을 설명합니다.</p></a><p class=post-meta><span class=post-meta-author>Lionel.J</span>
+<span aria-hidden=true>·</span>
+<span class=post-date-published>게시 <time datetime=2026-12-31T09:04:33+09:00>2026. 12. 31.</time></span>
+<span aria-hidden=true>·</span>
+<a class=post-meta-category href=/categories/ai/>AI</a></p></article><article class=post-preview><a href=/2026/12/30/mcp-stdio-sse-connection-troubleshooting/><h2 class=post-title>MCP 서버 연결 오류 진단: stdio, Streamable HTTP, SSE 점검 가이드</h2><p class=post-subtitle>전송·프로세스·스트림 경계를 먼저 분리하고 MCP Inspector로 수정 사항을 검증하세요.</p><p class=post-content-preview>MCP 서버 연결 오류의 주요 원인을 진단합니다. stdio JSON-RPC 스트림 깨짐, GUI 클라이언트의 PATH와 venv 해석 문제, Streamable HTTP 또는 SSE 연결 실패를 점검합니다.</p></a><p class=post-meta><span class=post-meta-author>Lionel.J</span>
 <span aria-hidden=true>·</span>
 <span class=post-date-published>게시 <time datetime=2026-12-30T09:04:33+09:00>2026. 12. 30.</time></span>
 <span aria-hidden=true>·</span>
@@ -44,10 +48,6 @@ post-container"><div data-pagefind-ignore=all><article class=post-preview><a hre
 <span aria-hidden=true>·</span>
 <span class=post-date-published>게시 <time datetime=2025-10-26T00:11:01+09:00>2025. 10. 26.</time></span>
 <span aria-hidden=true>·</span>
-<a class=post-meta-category href=/categories/tech/>Tech</a></p></article><article class=post-preview><a href=/2025/10/17/sleep-time-check/><h2 class=post-title>Time 해상도 체크</h2><p class=post-subtitle>usleep, sleep으로 time 해상도를 체크 해봅니다</p><p class=post-content-preview>usleep, sleep으로 time 해상도를 체크 해봅니다. 시스템에서 최대 시간 해상도를 확인해봅니다.</p></a><p class=post-meta><span class=post-meta-author>Lionel.J</span>
-<span aria-hidden=true>·</span>
-<span class=post-date-published>게시 <time datetime=2025-10-17T09:55:15+09:00>2025. 10. 17.</time></span>
-<span aria-hidden=true>·</span>
 <a class=post-meta-category href=/categories/tech/>Tech</a></p></article></div><nav class=pagination-nav aria-label="페이지 탐색" data-pagefind-ignore=all><ul class=pager><li class=pager-status aria-current=page>1 / 5</li><li class=next><a href=/page/2/ rel=next>Older Posts &rarr;</a></li></ul></nav></div><aside class="col-lg-3 col-lg-offset-0
 col-md-3 col-md-offset-0
 col-sm-12
@@ -57,7 +57,9 @@ sidebar-container" aria-label=사이드바><section class="visible-md visible-lg
 <i class="fab fa-twitter fa-stack-1x fa-inverse"></i></span></a></li><li><a target=_blank rel="noopener noreferrer" href=/img/wechat.png aria-label="WeChat QR 코드"><span class="fa-stack fa-lg" aria-hidden=true><i class="fas fa-circle fa-stack-2x"></i>
 <i class="fab fa-weixin fa-stack-1x fa-inverse"></i></span></a></li><li><a target=_blank rel="noopener noreferrer" href=https://github.com/hybridego aria-label="GitHub 프로필"><span class="fa-stack fa-lg" aria-hidden=true><i class="fas fa-circle fa-stack-2x"></i>
 <i class="fab fa-github fa-stack-1x fa-inverse"></i></span></a></li><li><a target=_blank rel="noopener noreferrer" href=https://www.linkedin.com/in/hocheol-jeon-5569b067/ aria-label="LinkedIn 프로필"><span class="fa-stack fa-lg" aria-hidden=true><i class="fas fa-circle fa-stack-2x"></i>
-<i class="fab fa-linkedin fa-stack-1x fa-inverse"></i></span></a></li></ul></div></section><section><hr><h2 class=sidebar-heading>QUICK LINKS</h2><ul class=list-inline><li><a target=_blank rel="noopener noreferrer" href=https://notebooklm.google/>NotebookLM</a></li><li><a target=_blank rel="noopener noreferrer" href=https://www.perplexity.ai/>Perplexity</a></li><li><a target=_blank rel="noopener noreferrer" href=https://chatgpt.com/>ChatGPT</a></li><li><a target=_blank rel="noopener noreferrer" href=https://claude.ai/new>Claude</a></li><li><a target=_blank rel="noopener noreferrer" href=https://grok.com/>Grok</a></li></ul></section><section><hr class="hidden-sm hidden-xs"><h2 class=sidebar-heading><a href=/tags/>FEATURED TAGS</a></h2><div class=tags><a href=/tags/ai/ title=ai>ai
+<i class="fab fa-linkedin fa-stack-1x fa-inverse"></i></span></a></li></ul></div></section><section><hr><h2 class=sidebar-heading>QUICK LINKS</h2><ul class=list-inline><li><a target=_blank rel="noopener noreferrer" href=https://notebooklm.google/>NotebookLM</a></li><li><a target=_blank rel="noopener noreferrer" href=https://www.perplexity.ai/>Perplexity</a></li><li><a target=_blank rel="noopener noreferrer" href=https://chatgpt.com/>ChatGPT</a></li><li><a target=_blank rel="noopener noreferrer" href=https://claude.ai/new>Claude</a></li><li><a target=_blank rel="noopener noreferrer" href=https://grok.com/>Grok</a></li></ul></section><section><hr class="hidden-sm hidden-xs"><h2 class=sidebar-heading><a href=/tags/>FEATURED TAGS</a></h2><div class=tags><a href=/tags/agent/ title=agent>agent
+</a><a href=/tags/ai/ title=ai>ai
+</a><a href=/tags/claude-code/ title="claude code">claude code
 </a><a href=/tags/docker/ title=docker>docker
 </a><a href=/tags/istio/ title=istio>istio
 </a><a href=/tags/linux/ title=linux>linux

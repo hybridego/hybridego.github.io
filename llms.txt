@@ -25,13 +25,14 @@
 
 ## Categories
 
-- [ai](https://hybridego.github.io/categories/ai/) (5 posts)
+- [ai](https://hybridego.github.io/categories/ai/) (6 posts)
 - [leetcode](https://hybridego.github.io/categories/leetcode/) (2 posts)
 - [tech](https://hybridego.github.io/categories/tech/) (37 posts)
 - [tips](https://hybridego.github.io/categories/tips/) (4 posts)
 
 ## Technical Posts
 
+- [백엔드 MCP 서버 스택: PR·SQL·브라우저 QA용 5개 서버 추천](https://hybridego.github.io/2026/12/31/backend-developer-mcp-servers-top5/) (2026-12-31 · AI): GitHub, PostgreSQL용 MCP Toolbox, Playwright, 참조 Filesystem·Git 서버, FastMCP 가드레일을 조합해 백엔드 MCP 스택을 구성하는 방법과 쓰기 경계, 토큰 예산을 설명합니다.
 - [MCP 서버 연결 오류 진단: stdio, Streamable HTTP, SSE 점검 가이드](https://hybridego.github.io/2026/12/30/mcp-stdio-sse-connection-troubleshooting/) (2026-12-30 · AI): MCP 서버 연결 오류의 주요 원인을 진단합니다. stdio JSON-RPC 스트림 깨짐, GUI 클라이언트의 PATH와 venv 해석 문제, Streamable HTTP 또는 SSE 연결 실패를 점검합니다.
 - [MCP 서버 구축 프레임워크 비교: FastMCP vs 공식 Python SDK](https://hybridego.github.io/2026/12/29/fastmcp-vs-official-mcp-python-sdk/) (2026-12-29 · AI): PrefectHQ/fastmcp와 modelcontextprotocol/python-sdk를 데코레이터, 전송 방식, 인증, OpenAPI 마운트, 테스트 관점에서 비교해 적합한 MCP 서버 프레임워크를 선택하도록 돕습니다.
 - [Claude Code 토큰 비용 절감: 컨텍스트 압축·MCP 정리·Headroom 설정](https://hybridego.github.io/2026/12/28/claude-code-token-cost-optimization/) (2026-12-28 · AI): 대용량 도구 출력과 MCP 확산으로 인한 Claude Code 토큰 낭비를 진단한 뒤, 범위 지정 지침과 세션 주기, Headroom 압축을 적용해 입력 토큰을 줄이는 실전 방법을 설명합니다.
